@@ -1,0 +1,31 @@
+model,route,values,max_error,tolerance
+overall,counts,9123,0.0,1e-12
+module,counts,9123,0.0,1e-12
+ridge_F0,manual design and inverse logit,9123,0.0,1e-10
+ridge_F0_cal,logit mapping,9123,0.0,1e-10
+ridge_F1,manual design and inverse logit,9123,1.1102230246251565e-16,1e-10
+ridge_F1_cal,logit mapping,9123,0.0,1e-10
+ridge_F2,manual design and inverse logit,9123,2.220446049250313e-16,1e-10
+ridge_F2_cal,logit mapping,9123,0.0,1e-10
+ridge_F3,manual design and inverse logit,9123,2.220446049250313e-16,1e-10
+ridge_F3_cal,logit mapping,9123,0.0,1e-10
+ridge_F4,manual design and inverse logit,9123,2.7755575615628914e-16,1e-10
+ridge_F4_cal,logit mapping,9123,0.0,1e-10
+elastic_F3,manual design and inverse logit,9123,2.220446049250313e-16,1e-10
+elastic_F3_cal,logit mapping,9123,0.0,1e-10
+forest_F3,tree leaf fractions,9123,5.551115123125783e-17,1e-10
+forest_F3_cal,logit mapping,9123,0.0,1e-10
+forest_F4,tree leaf fractions,9123,0.0,1e-10
+forest_F4_cal,logit mapping,9123,0.0,1e-10
+xgb_F1,native margins inverse logit,9123,3.042596957714139e-08,2e-07
+xgb_F1_cal,logit mapping,9123,0.0,1e-10
+xgb_F2,native margins inverse logit,9123,4.227887157037813e-08,2e-07
+xgb_F2_cal,logit mapping,9123,0.0,1e-10
+xgb_F3,native margins inverse logit,9123,4.060999275745658e-08,2e-07
+xgb_F3_cal,logit mapping,9123,0.0,1e-10
+xgb_F4,native margins inverse logit,9123,4.2847174308580094e-08,2e-07
+xgb_F4_cal,logit mapping,9123,0.0,1e-10
+ridge_early,manual design and inverse logit,9123,2.220446049250313e-16,1e-10
+ridge_demographic,manual design and inverse logit,9123,2.220446049250313e-16,1e-10
+ridge_history,manual design and inverse logit,9123,2.220446049250313e-16,1e-10
+ridge_dedup,manual design and inverse logit,9123,2.220446049250313e-16,1e-10

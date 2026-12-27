@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-27T01:48:48.189901+00:00",
+  "local": "2026-12-26T19:48:48.189901-06:00",
+  "stage": "prior to comparative fitting",
+  "sha256": {
+    "docs/Protocol.md": "6bd51aea0b6652e930ba4c7e19464f99a3fb375d84336ed8f05b20ed46ff352e",
+    "code/00_source.py": "fa1eca739f5aacffc8e27652b9ba0ad99e3c138a4204b485f73b44050734080e",
+    "code/01_intake.py": "a3fe85b00d3999e9108737d50421e13122c4b73c02ed79c490c7de4a88cbe79e",
+    "evidence/source.json": "122fc4a3b3d9e614127ce8c010750d3de4a7be29cf5f57a7bb2f6ff0fc947f26",
+    "evidence/intake.json": "78cefbd96718bdac7e3bbabd2f84cd19a2602bd253f5fd13d873944073417e07",
+    "evidence/versions.json": "f2502e4d50a5eb49b76bcaf425c5ee609b43867c2b809bf8cd9bc75aea56b348",
+    "results/relations.csv": "afe56f9750484708d67886ea39b077712880b4c2c294ec9489327ee9a56925fe",
+    "results/missing.csv": "f99c3be15036d854a8a909fbd6a6439c91c8171a99d0d859419da82b7245ac47",
+    "results/links.csv": "78ff85310eb39acf8453fcd8f41d9afd35a6fe1adf869f855309f832eb2f55d5",
+    "results/coverage.csv": "bb6754cae27e7ce8624a0a961a8fb2eec0b0594b8eea385d194cf5ba6b4b6b79"
+  }
+}

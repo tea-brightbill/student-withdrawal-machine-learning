@@ -1,0 +1,194 @@
+cohort,attribute,level,n,share
+development,code_module,AAA,369,0.03129240162822253
+development,code_module,BBB,3361,0.2850237449118046
+development,code_module,DDD,2784,0.23609226594301222
+development,code_module,EEE,926,0.07852781546811398
+development,code_module,FFF,3429,0.29079036635006783
+development,code_module,GGG,923,0.07827340569877883
+development,final_result,Distinction,1075,0.09116350067842605
+development,final_result,Fail,3227,0.27366010854816825
+development,final_result,Pass,5491,0.4656546811397558
+development,final_result,Withdrawn,1999,0.16952170963364993
+development,age_band,0-35,8222,0.6972523744911805
+development,age_band,35-55,3495,0.29638738127544095
+development,age_band,55<=,75,0.006360244233378561
+development,gender,F,5686,0.48219131614654004
+development,gender,M,6106,0.51780868385346
+development,disability,N,10673,0.9051051560379919
+development,disability,Y,1119,0.09489484396200815
+development,deprivation,0–20,2402,0.20369742198100407
+development,deprivation,20–40,2585,0.21921641791044777
+development,deprivation,40–60,2328,0.19742198100407055
+development,deprivation,60–80,2125,0.1802069199457259
+development,deprivation,80–100,1935,0.1640943012211669
+development,deprivation,Unknown,417,0.0353629579375848
+development,highest_education,A Level or Equivalent,5110,0.4333446404341927
+development,highest_education,HE Qualification,1640,0.1390773405698779
+development,highest_education,Lower Than A Level,4839,0.4103629579375848
+development,highest_education,No Formal quals,116,0.00983717774762551
+development,highest_education,Post Graduate Qualification,87,0.007377883310719132
+primary,code_module,AAA,314,0.04816689676330726
+primary,code_module,BBB,1662,0.2549470777726645
+primary,code_module,DDD,1249,0.19159380273048013
+primary,code_module,EEE,947,0.14526767909188526
+primary,code_module,FFF,1637,0.2511121337628471
+primary,code_module,GGG,710,0.10891240987881577
+primary,final_result,Distinction,831,0.12747353888633225
+primary,final_result,Fail,1355,0.20785396533210615
+primary,final_result,Pass,3346,0.5132689062739684
+primary,final_result,Withdrawn,987,0.1514035895075932
+primary,age_band,0-35,4486,0.6881423531216444
+primary,age_band,35-55,1984,0.3043411566191134
+primary,age_band,55<=,49,0.007516490259242215
+primary,gender,F,3086,0.47338548857186685
+primary,gender,M,3433,0.5266145114281332
+primary,disability,N,5930,0.9096487191287007
+primary,disability,Y,589,0.09035128087129927
+primary,deprivation,0–20,1266,0.19420156465715602
+primary,deprivation,20–40,1408,0.21598404663291915
+primary,deprivation,40–60,1339,0.20539960116582298
+primary,deprivation,60–80,1240,0.19021322288694584
+primary,deprivation,80–100,1050,0.16106764841233318
+primary,deprivation,Unknown,216,0.03313391624482283
+primary,highest_education,A Level or Equivalent,2848,0.4368768215984047
+primary,highest_education,HE Qualification,1001,0.15355115815309098
+primary,highest_education,Lower Than A Level,2576,0.39515263077159074
+primary,highest_education,No Formal quals,51,0.007823285780027611
+primary,highest_education,Post Graduate Qualification,43,0.006596103696886025
+unseen_CCC,code_module,CCC,1238,1.0
+unseen_CCC,final_result,Distinction,224,0.18093699515347333
+unseen_CCC,final_result,Fail,250,0.20193861066235863
+unseen_CCC,final_result,Pass,440,0.3554119547657512
+unseen_CCC,final_result,Withdrawn,324,0.2617124394184168
+unseen_CCC,age_band,0-35,824,0.6655896607431341
+unseen_CCC,age_band,35-55,392,0.3166397415185784
+unseen_CCC,age_band,55<=,22,0.017770597738287562
+unseen_CCC,gender,F,386,0.31179321486268174
+unseen_CCC,gender,M,852,0.6882067851373183
+unseen_CCC,disability,N,1153,0.931340872374798
+unseen_CCC,disability,Y,85,0.06865912762520193
+unseen_CCC,deprivation,0–20,202,0.1631663974151858
+unseen_CCC,deprivation,20–40,232,0.18739903069466882
+unseen_CCC,deprivation,40–60,234,0.1890145395799677
+unseen_CCC,deprivation,60–80,234,0.1890145395799677
+unseen_CCC,deprivation,80–100,248,0.20032310177705978
+unseen_CCC,deprivation,Unknown,88,0.07108239095315025
+unseen_CCC,highest_education,A Level or Equivalent,576,0.46526655896607433
+unseen_CCC,highest_education,HE Qualification,314,0.25363489499192243
+unseen_CCC,highest_education,Lower Than A Level,304,0.2455573505654281
+unseen_CCC,highest_education,No Formal quals,7,0.005654281098546042
+unseen_CCC,highest_education,Post Graduate Qualification,37,0.02988691437802908
+returning,code_module,AAA,34,0.05537459283387622
+returning,code_module,BBB,111,0.18078175895765472
+returning,code_module,DDD,198,0.32247557003257327
+returning,code_module,EEE,69,0.11237785016286644
+returning,code_module,FFF,197,0.32084690553745926
+returning,code_module,GGG,5,0.008143322475570033
+returning,final_result,Distinction,27,0.043973941368078175
+returning,final_result,Fail,214,0.3485342019543974
+returning,final_result,Pass,237,0.38599348534201955
+returning,final_result,Withdrawn,136,0.22149837133550487
+returning,age_band,0-35,406,0.6612377850162866
+returning,age_band,35-55,201,0.3273615635179153
+returning,age_band,55<=,7,0.011400651465798045
+returning,gender,F,246,0.4006514657980456
+returning,gender,M,368,0.5993485342019544
+returning,disability,N,513,0.8355048859934854
+returning,disability,Y,101,0.16449511400651465
+returning,deprivation,0–20,133,0.21661237785016288
+returning,deprivation,20–40,135,0.21986970684039087
+returning,deprivation,40–60,113,0.18403908794788273
+returning,deprivation,60–80,112,0.18241042345276873
+returning,deprivation,80–100,105,0.17100977198697068
+returning,deprivation,Unknown,16,0.026058631921824105
+returning,highest_education,A Level or Equivalent,275,0.44788273615635177
+returning,highest_education,HE Qualification,85,0.13843648208469056
+returning,highest_education,Lower Than A Level,241,0.3925081433224756
+returning,highest_education,No Formal quals,4,0.006514657980456026
+returning,highest_education,Post Graduate Qualification,9,0.014657980456026058
+all_common,code_module,AAA,348,0.04878732651058461
+all_common,code_module,BBB,1773,0.24856301696340952
+all_common,code_module,DDD,1447,0.20285994672648255
+all_common,code_module,EEE,1016,0.14243656245618955
+all_common,code_module,FFF,1834,0.25711481844946027
+all_common,code_module,GGG,715,0.10023832889387355
+all_common,final_result,Distinction,858,0.12028599467264825
+all_common,final_result,Fail,1569,0.21996354969858403
+all_common,final_result,Pass,3583,0.5023131922052433
+all_common,final_result,Withdrawn,1123,0.15743726342352446
+all_common,age_band,0-35,4892,0.6858264404878732
+all_common,age_band,35-55,2185,0.3063227253609982
+all_common,age_band,55<=,56,0.007850834151128557
+all_common,gender,F,3332,0.46712463199214915
+all_common,gender,M,3801,0.5328753680078508
+all_common,disability,N,6443,0.9032665077807375
+all_common,disability,Y,690,0.09673349221926258
+all_common,deprivation,0–20,1399,0.1961306603112295
+all_common,deprivation,20–40,1543,0.21631851955698864
+all_common,deprivation,40–60,1452,0.20356091406140475
+all_common,deprivation,60–80,1352,0.18954156736296088
+all_common,deprivation,80–100,1155,0.1619234543670265
+all_common,deprivation,Unknown,232,0.03252488434038974
+all_common,highest_education,A Level or Equivalent,3123,0.4378241973924015
+all_common,highest_education,HE Qualification,1086,0.15225010514510023
+all_common,highest_education,Lower Than A Level,2817,0.3949249964951633
+all_common,highest_education,No Formal quals,55,0.0077106406841441185
+all_common,highest_education,Post Graduate Qualification,52,0.007290060283190803
+all_unseen,code_module,AAA,314,0.040479566842851616
+all_unseen,code_module,BBB,1662,0.21425808946757768
+all_unseen,code_module,CCC,1238,0.1595977826479309
+all_unseen,code_module,DDD,1249,0.1610158566456104
+all_unseen,code_module,EEE,947,0.12208327961840917
+all_unseen,code_module,FFF,1637,0.21103519401830603
+all_unseen,code_module,GGG,710,0.09153023075931417
+all_unseen,final_result,Distinction,1055,0.13600618795926261
+all_unseen,final_result,Fail,1605,0.20690988784323835
+all_unseen,final_result,Pass,3786,0.48807528683769497
+all_unseen,final_result,Withdrawn,1311,0.16900863735980404
+all_unseen,age_band,0-35,5310,0.6845429934252932
+all_unseen,age_band,35-55,2376,0.3063039834987753
+all_unseen,age_band,55<=,71,0.009153023075931417
+all_unseen,gender,F,3472,0.4475957199948434
+all_unseen,gender,M,4285,0.5524042800051566
+all_unseen,disability,N,7083,0.9131107386876369
+all_unseen,disability,Y,674,0.08688926131236303
+all_unseen,deprivation,0–20,1468,0.18924842078122986
+all_unseen,deprivation,20–40,1640,0.21142194147221863
+all_unseen,deprivation,40–60,1573,0.20278458166817068
+all_unseen,deprivation,60–80,1474,0.19002191568905505
+all_unseen,deprivation,80–100,1298,0.1673327317261828
+all_unseen,deprivation,Unknown,304,0.03919040866314297
+all_unseen,highest_education,A Level or Equivalent,3424,0.44140776073224186
+all_unseen,highest_education,HE Qualification,1315,0.1695243006316875
+all_unseen,highest_education,Lower Than A Level,2880,0.3712775557560913
+all_unseen,highest_education,No Formal quals,58,0.007477117442310171
+all_unseen,highest_education,Post Graduate Qualification,80,0.010313265437669202
+all_eligible,code_module,AAA,348,0.0381453469253535
+all_eligible,code_module,BBB,1773,0.19434396580072344
+all_eligible,code_module,CCC,1990,0.21813000109613065
+all_eligible,code_module,DDD,1447,0.1586101063246739
+all_eligible,code_module,EEE,1016,0.11136687493149183
+all_eligible,code_module,FFF,1834,0.20103036281924805
+all_eligible,code_module,GGG,715,0.0783733421023786
+all_eligible,final_result,Distinction,1164,0.12758960868135483
+all_eligible,final_result,Fail,1975,0.21648580510796886
+all_eligible,final_result,Pass,4291,0.4703496656801491
+all_eligible,final_result,Withdrawn,1693,0.18557492053052724
+all_eligible,age_band,0-35,6246,0.6846432094705689
+all_eligible,age_band,35-55,2790,0.30582045379809275
+all_eligible,age_band,55<=,87,0.009536336731338375
+all_eligible,gender,F,3835,0.4203661076400307
+all_eligible,gender,M,5288,0.5796338923599693
+all_eligible,disability,N,8283,0.9079250246629398
+all_eligible,disability,Y,840,0.09207497533706017
+all_eligible,deprivation,0–20,1709,0.18732872958456648
+all_eligible,deprivation,20–40,1928,0.2113339910117286
+all_eligible,deprivation,40–60,1834,0.20103036281924805
+all_eligible,deprivation,60–80,1742,0.1909459607585224
+all_eligible,deprivation,80–100,1545,0.16935218678066424
+all_eligible,deprivation,Unknown,365,0.0400087690452702
+all_eligible,highest_education,A Level or Equivalent,4054,0.4443713690671928
+all_eligible,highest_education,HE Qualification,1548,0.16968102597829662
+all_eligible,highest_education,Lower Than A Level,3344,0.3665460922942015
+all_eligible,highest_education,No Formal quals,67,0.007344075413789323
+all_eligible,highest_education,Post Graduate Qualification,110,0.012057437246519784

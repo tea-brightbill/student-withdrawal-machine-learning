@@ -1,0 +1,10 @@
+child,parent,original,matched,unmatched
+studentInfo,courses,32593,32593,0
+studentRegistration,studentInfo,32593,32593,0
+studentInfo,studentRegistration,32593,32593,0
+assessments,courses,206,206,0
+vle,courses,6364,6364,0
+studentAssessment,assessments,173912,173912,0
+submissions,enrolled,173912,173912,0
+studentVle,vle,10655280,10655280,0
+studentVle,enrolled,10655280,10655280,0

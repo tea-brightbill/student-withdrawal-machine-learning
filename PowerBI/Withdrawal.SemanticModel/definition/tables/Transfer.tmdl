@@ -1,0 +1,110 @@
+table Transfer
+	lineageTag: d62430a5-4d08-58c7-bbd1-eadb358f7037
+
+	measure 'Test n' = IF(COUNTROWS('Transfer') = 1, SELECTEDVALUE('Transfer'[Vn]), BLANK())
+		formatString: #,0
+		lineageTag: 857215da-8a55-5d55-bbdb-43cae4ec563a
+
+	measure 'Observed risk' = IF(COUNTROWS('Transfer') = 1, SELECTEDVALUE('Transfer'[Vobs]), BLANK())
+		formatString: 0.0%
+		lineageTag: 18580e8f-be16-5294-ab63-5114ea685e07
+
+	measure 'Estimated risk' = IF(COUNTROWS('Transfer') = 1, SELECTEDVALUE('Transfer'[Vpred]), BLANK())
+		formatString: 0.0%
+		lineageTag: bb9457c8-7bfd-5280-9136-8bbc1f75371e
+
+	measure 'Test AUROC' = IF(COUNTROWS('Transfer') = 1, SELECTEDVALUE('Transfer'[Va]), BLANK())
+		formatString: 0.000
+		lineageTag: 1a51e6c9-439c-5eee-b199-e51fb7b86af4
+
+	measure 'Test Brier' = IF(COUNTROWS('Transfer') = 1, SELECTEDVALUE('Transfer'[Vb]), BLANK())
+		formatString: 0.00000
+		lineageTag: fae97e3f-35c3-5756-be70-3619fec996ad
+
+	column ModelKey
+		dataType: int64
+		isHidden
+		lineageTag: 47aebdcb-3e0a-5726-9cac-58c3163704d0
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+	column SliceKey
+		dataType: int64
+		isHidden
+		lineageTag: da75c22a-523a-5958-a23f-8cb448365959
+		summarizeBy: none
+		sourceColumn: SliceKey
+
+	column Population
+		dataType: string
+		lineageTag: 1ce7d490-ab84-5961-8dfe-91eb270c5ead
+		summarizeBy: none
+		sourceColumn: Population
+
+	column Vn
+		dataType: int64
+		isHidden
+		lineageTag: 9621ce42-6691-52a8-9df4-da99a4684dd2
+		summarizeBy: none
+		sourceColumn: Vn
+
+	column Vobs
+		dataType: double
+		isHidden
+		lineageTag: b2baf1f9-743b-570b-8f24-078a7183f698
+		summarizeBy: none
+		sourceColumn: Vobs
+
+	column Vpred
+		dataType: double
+		isHidden
+		lineageTag: 5a108305-187b-56a0-87c3-fc8559dc2f4b
+		summarizeBy: none
+		sourceColumn: Vpred
+
+	column Va
+		dataType: double
+		isHidden
+		lineageTag: 44ecfe67-34b0-5b33-97f2-428fb48b38d9
+		summarizeBy: none
+		sourceColumn: Va
+
+	column Vb
+		dataType: double
+		isHidden
+		lineageTag: 6ac6a2ec-12c6-5e0d-953d-76bd684e0e2c
+		summarizeBy: none
+		sourceColumn: Vb
+
+	partition Transfer = m
+		mode: import
+		source =
+			let
+				Cells = #table(type table [ModelKey = Int64.Type, SliceKey = Int64.Type, Population = text, Vn = Int64.Type, Vobs = number, Vpred = number, Va = number, Vb = number], {
+				{1, 0, "Common / new", 6519, 0.1514035895075932, 0.15443255491984215, 0.5685771500951268, 0.12864865034831918},
+				{2, 0, "Common / new", 6519, 0.1514035895075932, 0.14965653033796508, 0.6188668525978721, 0.12580445433460133},
+				{3, 0, "Common / new", 6519, 0.1514035895075932, 0.14799588736481237, 0.6214638822406395, 0.12563921999543845},
+				{5, 0, "Common / new", 6519, 0.1514035895075932, 0.1429064280005566, 0.6407046118704401, 0.12372245322414062},
+				{4, 0, "Common / new", 6519, 0.1514035895075932, 0.1579569721562166, 0.6263488803468957, 0.12533189226156513},
+				{6, 0, "Common / new", 6519, 0.1514035895075932, 0.15108230082347615, 0.6424250982219322, 0.12346134519562856},
+				{1, 1, "CCC / new", 1238, 0.2617124394184168, 0.12063005625804023, 0.546242267066483, 0.21178430311892757},
+				{2, 1, "CCC / new", 1238, 0.2617124394184168, 0.12065454350430203, 0.6556784720533809, 0.20687905045041544},
+				{3, 1, "CCC / new", 1238, 0.2617124394184168, 0.1061864876717015, 0.6631345057676202, 0.21147420724501326},
+				{5, 1, "CCC / new", 1238, 0.2617124394184168, 0.12842865147224264, 0.6622464003025637, 0.20359504918487092},
+				{4, 1, "CCC / new", 1238, 0.2617124394184168, 0.15217280499817673, 0.6458029418915634, 0.19871035026488507},
+				{6, 1, "CCC / new", 1238, 0.2617124394184168, 0.17377766833816669, 0.6584812383499472, 0.1925243752550871},
+				{1, 2, "Common / returning", 614, 0.22149837133550487, 0.1814178348736406, 0.5707835958651243, 0.17226911731394096},
+				{2, 2, "Common / returning", 614, 0.22149837133550487, 0.21953587443637815, 0.5778058085158749, 0.17375093207513256},
+				{3, 2, "Common / returning", 614, 0.22149837133550487, 0.22114396345277243, 0.5928501107555992, 0.17197361274440415},
+				{5, 2, "Common / returning", 614, 0.22149837133550487, 0.22638724637476174, 0.5826206005414719, 0.1736218573388618},
+				{4, 2, "Common / returning", 614, 0.22149837133550487, 0.21874286553516062, 0.5828282672901797, 0.1711277627117547},
+				{6, 2, "Common / returning", 614, 0.22149837133550487, 0.22544322128890004, 0.5787518459266552, 0.17246831358697132},
+				{1, 3, "All eligible", 9123, 0.18557492053052724, 0.14916445572493284, 0.5242203070357796, 0.15370540650937892},
+				{2, 3, "All eligible", 9123, 0.18557492053052724, 0.1485696925988092, 0.5958064598191111, 0.15067645825058645},
+				{3, 3, "All eligible", 9123, 0.18557492053052724, 0.1443619347661756, 0.5861905049610501, 0.15160576886452676},
+				{5, 3, "All eligible", 9123, 0.18557492053052724, 0.1459523256431168, 0.628533491162645, 0.1483623505860136},
+				{4, 3, "All eligible", 9123, 0.18557492053052724, 0.16141564923251922, 0.6180644471455976, 0.14816906129086982},
+				{6, 3, "All eligible", 9123, 0.18557492053052724, 0.16217853310948255, 0.6528169193234115, 0.14525362059567762}
+				})
+			in
+				Cells

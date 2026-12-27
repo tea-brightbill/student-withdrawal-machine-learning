@@ -1,0 +1,13 @@
+{
+  "rows": 32577,
+  "active": 27819,
+  "clicks": 7680126,
+  "submissions": 23496,
+  "max_day": 28,
+  "dedup_clicks": 7428722,
+  "invariance": [
+    "removed",
+    "changed"
+  ],
+  "tolerance": 1e-12
+}

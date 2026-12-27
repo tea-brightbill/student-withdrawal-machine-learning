@@ -1,0 +1,13 @@
+model,inputs,encoded,forbidden_fields,probabilities_changed_over_tolerance,max_abs_difference,fit_rows
+ridge_F0,2,8,0,0,0.0,11792
+ridge_F1,5,15,0,0,0.0,11792
+ridge_F2,10,20,0,0,0.0,11792
+ridge_F3,21,31,0,0,0.0,11792
+ridge_F4,23,33,0,0,0.0,11792
+elastic_F3,21,31,0,0,0.0,11792
+forest_F3,21,31,0,0,5.551115123125783e-17,11792
+forest_F4,23,33,0,0,5.551115123125783e-17,11792
+xgb_F1,5,15,0,0,0.0,11792
+xgb_F2,10,20,0,0,0.0,11792
+xgb_F3,21,31,0,0,0.0,11792
+xgb_F4,23,33,0,0,0.0,11792

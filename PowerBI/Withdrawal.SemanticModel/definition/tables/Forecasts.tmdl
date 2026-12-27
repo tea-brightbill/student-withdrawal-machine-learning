@@ -1,0 +1,90 @@
+table Forecasts
+	lineageTag: 8ca08311-3beb-5f4c-8375-69e36a051bd4
+
+	measure 'Brier' = IF(COUNTROWS('Forecasts') = 1, SELECTEDVALUE('Forecasts'[Vloss]), BLANK())
+		formatString: 0.00000
+		lineageTag: d8cc09fd-5ba0-5f37-b01c-f4c105f3ec02
+
+	measure 'Predicted' = IF(COUNTROWS('Forecasts') = 1, SELECTEDVALUE('Forecasts'[Vmean]), BLANK())
+		formatString: 0.0%
+		lineageTag: d61835e9-4fcb-53a3-b691-6076b0983c46
+
+	measure 'ROC area' = IF(COUNTROWS('Forecasts') = 1, SELECTEDVALUE('Forecasts'[Vauc]), BLANK())
+		formatString: 0.000
+		lineageTag: 873b5542-2b46-5d02-aee5-594d807a0c88
+
+	measure 'Avg precision' = IF(COUNTROWS('Forecasts') = 1, SELECTEDVALUE('Forecasts'[Vap]), BLANK())
+		formatString: 0.000
+		lineageTag: 58ce2c8f-072d-5c7e-9d00-da1d75399f78
+
+	measure 'Cal slope' = IF(COUNTROWS('Forecasts') = 1, SELECTEDVALUE('Forecasts'[Vslope]), BLANK())
+		formatString: 0.000
+		lineageTag: b374490f-544f-5e4f-8243-b3d296c12a97
+
+	measure 'Skill' = IF(COUNTROWS('Forecasts') = 1, SELECTEDVALUE('Forecasts'[Vskill]), BLANK())
+		formatString: 0.00%
+		lineageTag: 65abd1a2-2bd3-52bd-b486-47232dbc35c5
+
+	column ModelKey
+		dataType: int64
+		isHidden
+		lineageTag: f1c4b651-5d67-54c6-ae6a-e9c0e0107323
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+	column Vloss
+		dataType: double
+		isHidden
+		lineageTag: c0b9bc97-3e37-5bbb-8f21-2e69600c5428
+		summarizeBy: none
+		sourceColumn: Vloss
+
+	column Vmean
+		dataType: double
+		isHidden
+		lineageTag: fa43b1c6-ccfe-5158-8633-97083e6d0f18
+		summarizeBy: none
+		sourceColumn: Vmean
+
+	column Vauc
+		dataType: double
+		isHidden
+		lineageTag: bf7917d5-00d7-5830-9ece-324b2701994a
+		summarizeBy: none
+		sourceColumn: Vauc
+
+	column Vap
+		dataType: double
+		isHidden
+		lineageTag: c6b17d39-5274-562e-a204-bfb42f4aa9e4
+		summarizeBy: none
+		sourceColumn: Vap
+
+	column Vslope
+		dataType: double
+		isHidden
+		lineageTag: 1c049e8b-f985-50be-a370-c9c74e0e0922
+		summarizeBy: none
+		sourceColumn: Vslope
+
+	column Vskill
+		dataType: double
+		isHidden
+		lineageTag: 8e2a1495-e201-52d5-98f3-78667bac744c
+		summarizeBy: none
+		sourceColumn: Vskill
+
+	partition Forecasts = m
+		mode: import
+		source =
+			let
+				Cells = #table(type table [ModelKey = Int64.Type, Vloss = number, Vmean = number, Vauc = number, Vap = number, Vslope = number, Vskill = number], {
+				{1, 0.12864865034831918, 0.15443255491984215, 0.5685771500951268, 0.1881962149108225, 0.3575230622821204, 0.0012433817360711918},
+				{2, 0.12580445433460133, 0.14965653033796508, 0.6188668525978721, 0.22781663804849667, 0.6195291376658566, 0.023324138779766912},
+				{3, 0.12563921999543845, 0.14799588736481237, 0.6214638822406395, 0.23073877955741573, 0.6302359444719087, 0.02460692635162698},
+				{5, 0.12372245322414062, 0.1429064280005566, 0.6407046118704401, 0.25780270833015856, 0.7663591422887444, 0.03948763822321555},
+				{4, 0.12533189226156513, 0.1579569721562166, 0.6263488803468957, 0.23214644966576586, 0.7512778579761104, 0.02699284806437685},
+				{6, 0.12346134519562856, 0.15108230082347615, 0.6424250982219322, 0.26577912053589337, 0.9098517612712236, 0.04151473583249632}
+				})
+			in
+				Cells

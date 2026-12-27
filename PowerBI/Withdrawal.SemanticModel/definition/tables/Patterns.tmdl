@@ -1,0 +1,73 @@
+table Patterns
+	lineageTag: ab1dc65d-c258-5106-ab58-454168e0e4ce
+
+	measure 'Enrollments' = IF(COUNTROWS('Patterns') = 1, SELECTEDVALUE('Patterns'[Vn]), BLANK())
+		formatString: #,0
+		lineageTag: 0eedd3c4-1038-5051-9592-69800124a68f
+
+	measure 'Events' = IF(COUNTROWS('Patterns') = 1, SELECTEDVALUE('Patterns'[Vevents]), BLANK())
+		formatString: #,0
+		lineageTag: 0bf4264f-c9ba-5ca7-825a-b8d224d9d9a6
+
+	measure 'Exit rate' = IF(COUNTROWS('Patterns') = 1, SELECTEDVALUE('Patterns'[Vy]), BLANK())
+		formatString: 0.0%
+		lineageTag: 8c8dd821-c295-55cd-9be4-cbecf24a4583
+
+	column BinKey
+		dataType: int64
+		isHidden
+		lineageTag: bae7732a-f0b3-59f9-a02d-44722ba3cc15
+		summarizeBy: none
+		sourceColumn: BinKey
+
+	column Activity
+		dataType: string
+		lineageTag: ca7f28ca-37ef-5108-9301-a7e30a6bfcd3
+		summarizeBy: none
+		sourceColumn: Activity
+
+	column Period
+		dataType: string
+		lineageTag: 0f3b63eb-4379-562c-a559-c10a4c4bea9d
+		summarizeBy: none
+		sourceColumn: Period
+
+	column Vn
+		dataType: int64
+		isHidden
+		lineageTag: 6e3485b9-e7e7-5118-b653-34815867923f
+		summarizeBy: none
+		sourceColumn: Vn
+
+	column Vevents
+		dataType: int64
+		isHidden
+		lineageTag: 08a3a4ec-3900-5905-b5b0-2a01f7de8f09
+		summarizeBy: none
+		sourceColumn: Vevents
+
+	column Vy
+		dataType: double
+		isHidden
+		lineageTag: d806d849-5e16-5eca-81d9-92f8ef0c9006
+		summarizeBy: none
+		sourceColumn: Vy
+
+	partition Patterns = m
+		mode: import
+		source =
+			let
+				Cells = #table(type table [BinKey = Int64.Type, Activity = text, Period = text, Vn = Int64.Type, Vevents = Int64.Type, Vy = number], {
+				{0, "1   /   0 clicks", "2013 training", 611, 147, 0.24058919803600654},
+				{1, "2   /   1–25 clicks", "2013 training", 1006, 183, 0.18190854870775347},
+				{2, "3   /   26–100 clicks", "2013 training", 2280, 428, 0.18771929824561404},
+				{3, "4   /   101–300 clicks", "2013 training", 3910, 681, 0.1741687979539642},
+				{4, "5   /   301+ clicks", "2013 training", 3985, 560, 0.14052697616060225},
+				{5, "1   /   0 clicks", "2014J test", 197, 43, 0.2182741116751269},
+				{6, "2   /   1–25 clicks", "2014J test", 518, 120, 0.23166023166023167},
+				{7, "3   /   26–100 clicks", "2014J test", 1477, 263, 0.1780636425186188},
+				{8, "4   /   101–300 clicks", "2014J test", 2245, 331, 0.14743875278396437},
+				{9, "5   /   301+ clicks", "2014J test", 2082, 230, 0.11047070124879924}
+				})
+			in
+				Cells

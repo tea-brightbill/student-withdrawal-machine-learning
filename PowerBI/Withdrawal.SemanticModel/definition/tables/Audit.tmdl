@@ -1,0 +1,111 @@
+table Audit
+	lineageTag: 8c387171-0391-5942-b270-8cf5c69b9b3e
+
+	measure 'Eligible' = IF(COUNTROWS('Audit') = 1, SELECTEDVALUE('Audit'[Vn]), BLANK())
+		formatString: #,0
+		lineageTag: 425176fc-737f-5dc6-b8a3-739abcbba74a
+
+	measure 'Later exits' = IF(COUNTROWS('Audit') = 1, SELECTEDVALUE('Audit'[Vevent]), BLANK())
+		formatString: #,0
+		lineageTag: 4a71233f-5bcc-5304-b1eb-e13e178b06a7
+
+	measure 'Flag rate' = IF(COUNTROWS('Audit') = 1, SELECTEDVALUE('Audit'[Vsel]), BLANK())
+		formatString: 0.0%
+		lineageTag: b80dd538-9e63-59de-ac81-37366c88841a
+
+	measure 'Coverage' = IF(COUNTROWS('Audit') = 1, SELECTEDVALUE('Audit'[Vrec]), BLANK())
+		formatString: 0.0%
+		lineageTag: ea324057-f22e-5dc0-8dd5-f1fd930cd689
+
+	measure 'False positive' = IF(COUNTROWS('Audit') = 1, SELECTEDVALUE('Audit'[Vfp]), BLANK())
+		formatString: 0.0%
+		lineageTag: cc758765-ea29-5c38-a8eb-444c7a220d03
+
+	measure 'False negative' = IF(COUNTROWS('Audit') = 1, SELECTEDVALUE('Audit'[Vfn]), BLANK())
+		formatString: 0.0%
+		lineageTag: 91498640-1f33-507b-8987-b63da923a866
+
+	column CellKey
+		dataType: int64
+		isHidden
+		lineageTag: ea78dc8d-14c9-5bb8-9e43-80856507db2d
+		summarizeBy: none
+		sourceColumn: CellKey
+
+	column Attribute
+		dataType: string
+		lineageTag: b31b47e9-9d52-5dca-a1e8-c7a1cb88a129
+		summarizeBy: none
+		sourceColumn: Attribute
+
+	column Segment
+		dataType: string
+		lineageTag: 842aed8d-b5f6-5c95-b096-77155384c6a1
+		summarizeBy: none
+		sourceColumn: Segment
+
+	column Vn
+		dataType: int64
+		isHidden
+		lineageTag: 6d0c3f55-973e-54fa-a5b8-575b256442a1
+		summarizeBy: none
+		sourceColumn: Vn
+
+	column Vevent
+		dataType: int64
+		isHidden
+		lineageTag: 176a775d-5403-5d9a-a525-ebcca448d471
+		summarizeBy: none
+		sourceColumn: Vevent
+
+	column Vsel
+		dataType: double
+		isHidden
+		lineageTag: 2d9dfbf2-3c87-5c09-b759-c66dde710145
+		summarizeBy: none
+		sourceColumn: Vsel
+
+	column Vrec
+		dataType: double
+		isHidden
+		lineageTag: ffe52a93-b26e-5c7b-9ec4-7e6835b6b05c
+		summarizeBy: none
+		sourceColumn: Vrec
+
+	column Vfp
+		dataType: double
+		isHidden
+		lineageTag: 2637e9a6-27d1-5383-892e-f16912f86b78
+		summarizeBy: none
+		sourceColumn: Vfp
+
+	column Vfn
+		dataType: double
+		isHidden
+		lineageTag: 6c236a89-a849-5548-b5d1-fcc0da510b32
+		summarizeBy: none
+		sourceColumn: Vfn
+
+	partition Audit = m
+		mode: import
+		source =
+			let
+				Cells = #table(type table [CellKey = Int64.Type, Attribute = text, Segment = text, Vn = Int64.Type, Vevent = Int64.Type, Vsel = number, Vrec = number, Vfp = number, Vfn = number], {
+				{481, "Age", "Age / 0-35", 4486, 695, 0.11680784663397235, 0.19424460431654678, 0.10261144816671063, 0.8057553956834532},
+				{485, "Age", "Age / 35-55", 1984, 283, 0.06300403225806452, 0.14487632508833923, 0.04938271604938271, 0.8551236749116607},
+				{489, "Gender", "Gender / F", 3086, 468, 0.06772521062864549, 0.12606837606837606, 0.057295645530939646, 0.8739316239316239},
+				{493, "Gender", "Gender / M", 3433, 519, 0.12875036411302068, 0.22736030828516376, 0.11118737131091283, 0.7726396917148363},
+				{497, "Disability", "Disability / N", 5930, 847, 0.09696458684654301, 0.17473435655253838, 0.08400550855793823, 0.8252656434474617},
+				{501, "Disability", "Disability / Y", 589, 140, 0.12903225806451613, 0.20714285714285716, 0.10467706013363029, 0.7928571428571428},
+				{505, "Area band", "Area band / 0–20", 1266, 214, 0.10742496050552923, 0.18691588785046728, 0.09125475285171103, 0.8130841121495327},
+				{509, "Area band", "Area band / 20–40", 1408, 240, 0.09872159090909091, 0.14166666666666666, 0.0898972602739726, 0.8583333333333334},
+				{513, "Area band", "Area band / 40–60", 1339, 205, 0.1053024645257655, 0.22926829268292684, 0.08289241622574955, 0.7707317073170732},
+				{517, "Area band", "Area band / 60–80", 1240, 163, 0.09435483870967742, 0.147239263803681, 0.08635097493036212, 0.852760736196319},
+				{521, "Area band", "Area band / 80–100", 1050, 140, 0.09047619047619047, 0.17857142857142858, 0.07692307692307693, 0.8214285714285714},
+				{525, "Area band", "Area band / Unknown", 216, 25, 0.10648148148148148, 0.28, 0.08376963350785341, 0.72},
+				{529, "Education", "Education / A Level or Equivalent", 2848, 392, 0.06355337078651685, 0.11989795918367346, 0.05456026058631922, 0.8801020408163265},
+				{533, "Education", "Education / HE Qualification", 1001, 133, 0.029970029970029972, 0.10526315789473684, 0.018433179723502304, 0.8947368421052632},
+				{537, "Education", "Education / Lower Than A Level", 2576, 444, 0.1622670807453416, 0.24549549549549549, 0.1449343339587242, 0.7545045045045045}
+				})
+			in
+				Cells

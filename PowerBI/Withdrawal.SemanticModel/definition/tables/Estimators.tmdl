@@ -1,0 +1,30 @@
+table Estimators
+	lineageTag: 322879cf-8bb4-5f27-a9fe-aa9e32ddcdfa
+
+	column ModelKey
+		dataType: int64
+		isHidden
+		lineageTag: da186272-58a7-5764-b119-24c9e2863d62
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+	column Estimator
+		dataType: string
+		lineageTag: 9e78af7c-8ee0-5609-a2d8-b92045d35bd5
+		summarizeBy: none
+		sourceColumn: Estimator
+
+	partition Estimators = m
+		mode: import
+		source =
+			let
+				Cells = #table(type table [ModelKey = Int64.Type, Estimator = text], {
+				{1, "1  Entry | Ridge"},
+				{2, "2  Activity | Ridge"},
+				{3, "3  Weekly | Ridge"},
+				{4, "4  Weekly | XGB"},
+				{5, "5  Submissions | Ridge"},
+				{6, "6  Submissions | XGB"}
+				})
+			in
+				Cells

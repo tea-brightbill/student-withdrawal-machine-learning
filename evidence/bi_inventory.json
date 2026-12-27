@@ -1,0 +1,51 @@
+{
+  "rows": {
+    "Estimators": 6,
+    "Forecasts": 6,
+    "Transfer": 24,
+    "Support": 24,
+    "Audit": 15,
+    "Patterns": 10
+  },
+  "measures": {
+    "Forecasts.Brier": "Vloss",
+    "Forecasts.Predicted": "Vmean",
+    "Forecasts.ROC area": "Vauc",
+    "Forecasts.Avg precision": "Vap",
+    "Forecasts.Cal slope": "Vslope",
+    "Forecasts.Skill": "Vskill",
+    "Transfer.Test n": "Vn",
+    "Transfer.Observed risk": "Vobs",
+    "Transfer.Estimated risk": "Vpred",
+    "Transfer.Test AUROC": "Va",
+    "Transfer.Test Brier": "Vb",
+    "Support.Reviewed": "Vn",
+    "Support.Withdrawals": "Vevents",
+    "Support.Precision": "Vppv",
+    "Support.Recall": "Vrec",
+    "Support.Lift": "Vlift",
+    "Audit.Eligible": "Vn",
+    "Audit.Later exits": "Vevent",
+    "Audit.Flag rate": "Vsel",
+    "Audit.Coverage": "Vrec",
+    "Audit.False positive": "Vfp",
+    "Audit.False negative": "Vfn",
+    "Patterns.Enrollments": "Vn",
+    "Patterns.Events": "Vevents",
+    "Patterns.Exit rate": "Vy"
+  },
+  "pages": [
+    "fca73630b5775710",
+    "fb5c6ba4b5b05792",
+    "bb3afc8f38355534",
+    "9456c0613a8856e5",
+    "2e720d9cf87552bc"
+  ],
+  "visuals": [
+    7,
+    8,
+    8,
+    7,
+    7
+  ]
+}

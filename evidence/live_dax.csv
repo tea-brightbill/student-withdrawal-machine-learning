@@ -1,0 +1,6 @@
+﻿"TableName","Rows","Measures","Values","MaxAbsError","TotalsBlank"
+"Forecasts","6","6","36","2.77555756156289E-17","True"
+"Transfer","24","5","120","2.77555756156289E-17","True"
+"Support","24","5","120","2.22044604925031E-16","True"
+"Audit","15","6","90","2.77555756156289E-17","True"
+"Patterns","10","3","30","2.77555756156289E-17","True"

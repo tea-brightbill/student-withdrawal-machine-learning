@@ -1,0 +1,193 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "a876dcd5107b52b4",
+  "position": {
+    "x": 288,
+    "y": 415,
+    "width": 1023,
+    "height": 275,
+    "z": 600,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Estimators"
+                    }
+                  },
+                  "Property": "Estimator"
+                }
+              },
+              "queryRef": "Estimators.Estimator",
+              "nativeQueryRef": "Estimator"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transfer"
+                    }
+                  },
+                  "Property": "Population"
+                }
+              },
+              "queryRef": "Transfer.Population",
+              "nativeQueryRef": "Population"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transfer"
+                    }
+                  },
+                  "Property": "Test n"
+                }
+              },
+              "queryRef": "Transfer.Test n",
+              "nativeQueryRef": "Test n"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transfer"
+                    }
+                  },
+                  "Property": "Observed risk"
+                }
+              },
+              "queryRef": "Transfer.Observed risk",
+              "nativeQueryRef": "Observed risk"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transfer"
+                    }
+                  },
+                  "Property": "Estimated risk"
+                }
+              },
+              "queryRef": "Transfer.Estimated risk",
+              "nativeQueryRef": "Estimated risk"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transfer"
+                    }
+                  },
+                  "Property": "Test AUROC"
+                }
+              },
+              "queryRef": "Transfer.Test AUROC",
+              "nativeQueryRef": "Test AUROC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transfer"
+                    }
+                  },
+                  "Property": "Test Brier"
+                }
+              },
+              "queryRef": "Transfer.Test Brier",
+              "nativeQueryRef": "Test Brier"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select a population to compare models or scroll for all combinations'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#123756'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D3E0E6'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

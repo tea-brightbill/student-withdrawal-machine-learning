@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-27T01:53:28.632181+00:00",
+  "stage": "development complete, before scoring 2014J",
+  "students": 11672,
+  "enrollments": 11792,
+  "events": 1999,
+  "parameters": 50,
+  "folds": 4,
+  "sha256": {
+    "code/03_train.py": "6b53ef16b6107ceb67adaa87482eeaa0f4769be84860e1ebe5893fefc7d94e2e",
+    "code/common.py": "5e62c4c577b341a11a6f8bcb04e3a38e58d894f9ee52e6c42debc37b01438515",
+    "code/02_features.py": "0dd398a43928f3167c836626cf0c7e11e1ea745dffa913dcd61ff2fa4acd1a5e",
+    "results/search.csv": "5997fc7f274dd31fba18094e689148afd9366bb4aa4997e569e15c42c059fdf1",
+    "results/selection.csv": "ef67f02c3ffdf8ad61cfee7d0dd767dd8ce005748c3cfdc520561f07ed4f9d84",
+    "results/module_baseline.csv": "d052bbe91c188d16cb91b43707218570733c1c1d00e0065f922201be12cc74dd",
+    "docs/Protocol.md": "6bd51aea0b6652e930ba4c7e19464f99a3fb375d84336ed8f05b20ed46ff352e"
+  }
+}

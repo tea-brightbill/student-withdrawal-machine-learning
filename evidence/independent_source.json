@@ -1,0 +1,11 @@
+{
+  "interactions": 10655280,
+  "clicks": 39605099,
+  "assessment_rows": 173912,
+  "eligible": 27420,
+  "primary": 6519,
+  "numeric_feature_checks": 575820,
+  "max_error": 1.1102230246251565e-16,
+  "development_overlap": 0,
+  "split_students": 0
+}

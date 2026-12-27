@@ -1,0 +1,145 @@
+model,feature,coefficient
+ridge_F0,intercept,-1.880886922415227
+ridge_F0,category__code_module_AAA,-0.013593966267926796
+ridge_F0,category__code_module_BBB,0.16648800292748384
+ridge_F0,category__code_module_DDD,0.7237015798387342
+ridge_F0,category__code_module_EEE,-0.022923128711056444
+ridge_F0,category__code_module_FFF,0.3775240767979675
+ridge_F0,category__code_module_GGG,-1.2311973437609907
+ridge_F0,category__season_B,0.029590227391755583
+ridge_F0,category__season_J,-0.029591006567650752
+ridge_F1,intercept,-1.7949322400575416
+ridge_F1,category__code_module_AAA,0.0702148026581809
+ridge_F1,category__code_module_BBB,0.14283504141532674
+ridge_F1,category__code_module_DDD,0.7413256488921216
+ridge_F1,category__code_module_EEE,0.0005605374122912687
+ridge_F1,category__code_module_FFF,0.3716622540580737
+ridge_F1,category__code_module_GGG,-1.3265971823361131
+ridge_F1,category__season_B,0.033035958382086374
+ridge_F1,category__season_J,-0.033034856282199036
+ridge_F1,category__highest_education_A Level or Equivalent,-0.2536275038590169
+ridge_F1,category__highest_education_HE Qualification,-0.33210769726092476
+ridge_F1,category__highest_education_Lower Than A Level,0.14287722785432722
+ridge_F1,category__highest_education_No Formal quals,0.5847276067826543
+ridge_F1,category__highest_education_Post Graduate Qualification,-0.14186853141716005
+ridge_F1,continuous__lead_log,0.02335253728753974
+ridge_F1,continuous__exposure,-0.007869357841420918
+ridge_F2,intercept,-1.8359159887064298
+ridge_F2,category__code_module_AAA,0.21239919767959917
+ridge_F2,category__code_module_BBB,0.006862339206910297
+ridge_F2,category__code_module_DDD,0.89492090639162
+ridge_F2,category__code_module_EEE,0.0005850086318456742
+ridge_F2,category__code_module_FFF,0.581516208245779
+ridge_F2,category__code_module_GGG,-1.696254172786127
+ridge_F2,category__season_B,0.07617096257037652
+ridge_F2,category__season_J,-0.07614147520066976
+ridge_F2,category__highest_education_A Level or Equivalent,-0.26696672782175684
+ridge_F2,category__highest_education_HE Qualification,-0.3114458205387328
+ridge_F2,category__highest_education_Lower Than A Level,0.10581501834036368
+ridge_F2,category__highest_education_No Formal quals,0.5548033044380131
+ridge_F2,category__highest_education_Post Graduate Qualification,-0.08217628704816811
+ridge_F2,continuous__lead_log,0.04391874500317218
+ridge_F2,continuous__exposure,-0.010941808530865764
+ridge_F2,continuous__click_log,0.11116436555675331
+ridge_F2,continuous__active_fraction,-0.279122927851391
+ridge_F2,continuous__resource_log,-0.19334681219444722
+ridge_F2,continuous__days_since,0.12641814443438745
+ridge_F2,continuous__no_activity,-0.060850953048090226
+ridge_F3,intercept,-1.8253577965401016
+ridge_F3,category__code_module_AAA,0.22763565372714065
+ridge_F3,category__code_module_BBB,-0.0838481865507975
+ridge_F3,category__code_module_DDD,0.8589049260684397
+ridge_F3,category__code_module_EEE,0.10491633123393222
+ridge_F3,category__code_module_FFF,0.6283483898298774
+ridge_F3,category__code_module_GGG,-1.7359560906990141
+ridge_F3,category__season_B,0.07549736357783848
+ridge_F3,category__season_J,-0.0754963399682856
+ridge_F3,category__highest_education_A Level or Equivalent,-0.26447749142817273
+ridge_F3,category__highest_education_HE Qualification,-0.30837754058520517
+ridge_F3,category__highest_education_Lower Than A Level,0.10783436447093786
+ridge_F3,category__highest_education_No Formal quals,0.5559955123397364
+ridge_F3,category__highest_education_Post Graduate Qualification,-0.09097382118775578
+ridge_F3,continuous__lead_log,0.04210524742984569
+ridge_F3,continuous__exposure,-0.009702748958237854
+ridge_F3,continuous__click_log,0.38103306239281437
+ridge_F3,continuous__active_fraction,-0.16659424610386422
+ridge_F3,continuous__resource_log,-0.2192910385899889
+ridge_F3,continuous__days_since,0.0748831641554442
+ridge_F3,continuous__no_activity,0.012811118479695733
+ridge_F3,continuous__week1_log_rate,-0.09076334262396278
+ridge_F3,continuous__week2_log_rate,-0.14310568440192456
+ridge_F3,continuous__week3_log_rate,-0.03284459643540936
+ridge_F3,continuous__week4_log_rate,-0.09376707007526974
+ridge_F3,continuous__late_share,-0.0947826339295751
+ridge_F3,continuous__peak_share,0.014841587884050076
+ridge_F3,continuous__gap_fraction,0.03454245589046569
+ridge_F3,continuous__decay_share,0.02830667675778669
+ridge_F3,continuous__forum_share,0.0005408159887068109
+ridge_F3,continuous__quiz_share,-0.05803787605391394
+ridge_F3,continuous__content_share,-0.037554700834095164
+ridge_F4,intercept,-1.8935425682710032
+ridge_F4,category__code_module_AAA,0.3780670521739262
+ridge_F4,category__code_module_BBB,0.1148396747898209
+ridge_F4,category__code_module_DDD,0.9588374964483326
+ridge_F4,category__code_module_EEE,-0.37011392009939575
+ridge_F4,category__code_module_FFF,0.7177933283703698
+ridge_F4,category__code_module_GGG,-1.7992548078184831
+ridge_F4,category__season_B,0.12419548813833367
+ridge_F4,category__season_J,-0.1240266642736727
+ridge_F4,category__highest_education_A Level or Equivalent,-0.2549690543557447
+ridge_F4,category__highest_education_HE Qualification,-0.30110372055536727
+ridge_F4,category__highest_education_Lower Than A Level,0.09599718685331843
+ridge_F4,category__highest_education_No Formal quals,0.5270424551115697
+ridge_F4,category__highest_education_Post Graduate Qualification,-0.06679804318915845
+ridge_F4,continuous__lead_log,0.038616897864554287
+ridge_F4,continuous__exposure,0.0002980269307709469
+ridge_F4,continuous__click_log,0.2828999978287017
+ridge_F4,continuous__active_fraction,-0.1421633791448529
+ridge_F4,continuous__resource_log,-0.09176497942513608
+ridge_F4,continuous__days_since,0.032934749106379266
+ridge_F4,continuous__no_activity,0.020252755716717075
+ridge_F4,continuous__week1_log_rate,-0.07327202889648259
+ridge_F4,continuous__week2_log_rate,-0.11387216485186033
+ridge_F4,continuous__week3_log_rate,-0.010327139822604563
+ridge_F4,continuous__week4_log_rate,-0.07406543525190211
+ridge_F4,continuous__late_share,-0.05739301189623447
+ridge_F4,continuous__peak_share,0.0015987166704755627
+ridge_F4,continuous__gap_fraction,0.011493142078384365
+ridge_F4,continuous__decay_share,-0.003927687625352198
+ridge_F4,continuous__forum_share,0.013240567833016543
+ridge_F4,continuous__quiz_share,0.03741531868361313
+ridge_F4,continuous__content_share,-0.03396083669952308
+ridge_F4,continuous__submitted_log,-0.5913448343419481
+ridge_F4,continuous__days_since_submit,-0.27024033682239884
+elastic_F3,intercept,-1.7443571060243808
+elastic_F3,category__code_module_AAA,0.10867174802286476
+elastic_F3,category__code_module_BBB,-0.18704304541313446
+elastic_F3,category__code_module_DDD,0.7506882027364797
+elastic_F3,category__code_module_EEE,0.0
+elastic_F3,category__code_module_FFF,0.518091823062825
+elastic_F3,category__code_module_GGG,-1.850743656353603
+elastic_F3,category__season_B,0.021463884883072656
+elastic_F3,category__season_J,-0.12727320539743636
+elastic_F3,category__highest_education_A Level or Equivalent,-0.18461156455304456
+elastic_F3,category__highest_education_HE Qualification,-0.22741283667172932
+elastic_F3,category__highest_education_Lower Than A Level,0.18651549261950592
+elastic_F3,category__highest_education_No Formal quals,0.6232574574148484
+elastic_F3,category__highest_education_Post Graduate Qualification,0.0
+elastic_F3,continuous__lead_log,0.041723393001317007
+elastic_F3,continuous__exposure,-0.009537645876503699
+elastic_F3,continuous__click_log,0.3583657932319707
+elastic_F3,continuous__active_fraction,-0.16720684344186337
+elastic_F3,continuous__resource_log,-0.21046256483601464
+elastic_F3,continuous__days_since,0.0726603486761356
+elastic_F3,continuous__no_activity,0.006613032305068312
+elastic_F3,continuous__week1_log_rate,-0.08772576177424274
+elastic_F3,continuous__week2_log_rate,-0.13891059313244783
+elastic_F3,continuous__week3_log_rate,-0.03137112203070002
+elastic_F3,continuous__week4_log_rate,-0.08931027414664022
+elastic_F3,continuous__late_share,-0.09013054443146938
+elastic_F3,continuous__peak_share,0.012393564731819552
+elastic_F3,continuous__gap_fraction,0.03724708238159288
+elastic_F3,continuous__decay_share,0.022269193523196448
+elastic_F3,continuous__forum_share,0.002913403504777219
+elastic_F3,continuous__quiz_share,-0.055905945778171436
+elastic_F3,continuous__content_share,-0.03420925942240488

@@ -1,0 +1,110 @@
+table Support
+	lineageTag: 2aa57bb3-158b-59a5-b6cd-800f57ac22bf
+
+	measure 'Reviewed' = IF(COUNTROWS('Support') = 1, SELECTEDVALUE('Support'[Vn]), BLANK())
+		formatString: #,0
+		lineageTag: 3da3206c-6b5d-5f42-b405-71dfd1e97c41
+
+	measure 'Withdrawals' = IF(COUNTROWS('Support') = 1, SELECTEDVALUE('Support'[Vevents]), BLANK())
+		formatString: #,0
+		lineageTag: 93ec47ec-1595-52de-bb44-0c0356f36903
+
+	measure 'Precision' = IF(COUNTROWS('Support') = 1, SELECTEDVALUE('Support'[Vppv]), BLANK())
+		formatString: 0.0%
+		lineageTag: d0f22fef-4259-5bb5-bcce-2f17ba2efb99
+
+	measure 'Recall' = IF(COUNTROWS('Support') = 1, SELECTEDVALUE('Support'[Vrec]), BLANK())
+		formatString: 0.0%
+		lineageTag: 04decc47-25b1-5a46-b401-3b05144d84cc
+
+	measure 'Lift' = IF(COUNTROWS('Support') = 1, SELECTEDVALUE('Support'[Vlift]), BLANK())
+		formatString: 0.00
+		lineageTag: 2c0efbad-2f14-58a9-9e1f-8014bb45e54c
+
+	column ModelKey
+		dataType: int64
+		isHidden
+		lineageTag: 9df6bb2e-c5a5-5b31-b307-12afedb34e0e
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+	column RateKey
+		dataType: int64
+		isHidden
+		lineageTag: e5635b1c-66a1-5179-8588-5b99bdcda3b9
+		summarizeBy: none
+		sourceColumn: RateKey
+
+	column Budget
+		dataType: string
+		lineageTag: 22560bb1-ebfa-5449-85e2-e5af5b82b637
+		summarizeBy: none
+		sourceColumn: Budget
+
+	column Vn
+		dataType: int64
+		isHidden
+		lineageTag: 5d487f82-aff0-5754-906b-2acd7750a4c7
+		summarizeBy: none
+		sourceColumn: Vn
+
+	column Vevents
+		dataType: int64
+		isHidden
+		lineageTag: c14b55ab-bf3e-560c-8f4f-40de3e4333ba
+		summarizeBy: none
+		sourceColumn: Vevents
+
+	column Vppv
+		dataType: double
+		isHidden
+		lineageTag: 62c4c3a4-5c9e-518f-aa09-b5b11199d8f9
+		summarizeBy: none
+		sourceColumn: Vppv
+
+	column Vrec
+		dataType: double
+		isHidden
+		lineageTag: e88cceef-ad59-5941-8b87-9151d4f0ae49
+		summarizeBy: none
+		sourceColumn: Vrec
+
+	column Vlift
+		dataType: double
+		isHidden
+		lineageTag: bd710a71-2e85-5c7c-b6ae-663afbeefbb1
+		summarizeBy: none
+		sourceColumn: Vlift
+
+	partition Support = m
+		mode: import
+		source =
+			let
+				Cells = #table(type table [ModelKey = Int64.Type, RateKey = Int64.Type, Budget = text, Vn = Int64.Type, Vevents = Int64.Type, Vppv = number, Vrec = number, Vlift = number], {
+				{1, 5, "05%", 325, 72, 0.22153846153846155, 0.0729483282674772, 1.463231236848258},
+				{1, 10, "10%", 651, 135, 0.2073732718894009, 0.13677811550151975, 1.3696720967041585},
+				{1, 20, "20%", 1303, 266, 0.20414428242517269, 0.2695035460992908, 1.348345062948025},
+				{1, 30, "30%", 1955, 382, 0.19539641943734015, 0.38703140830800403, 1.2905666244296052},
+				{2, 5, "05%", 325, 98, 0.30153846153846153, 0.09929078014184398, 1.9916202945990178},
+				{2, 10, "10%", 651, 181, 0.2780337941628264, 0.1833839918946302, 1.836375181507057},
+				{2, 20, "20%", 1303, 313, 0.2402148887183423, 0.3171225937183384, 1.5865864838448565},
+				{2, 30, "30%", 1955, 440, 0.22506393861892582, 0.4457953394123607, 1.4865165307566133},
+				{3, 5, "05%", 325, 103, 0.3169230769230769, 0.10435663627152988, 2.0932335749357023},
+				{3, 10, "10%", 651, 177, 0.271889400921659, 0.17933130699088146, 1.7957923045676745},
+				{3, 20, "20%", 1303, 320, 0.24558710667689945, 0.3242147922998987, 1.622069248659278},
+				{3, 30, "30%", 1955, 445, 0.22762148337595908, 0.4508611955420466, 1.503408764060666},
+				{5, 5, "05%", 325, 125, 0.38461538461538464, 0.12664640324214793, 2.540332008417115},
+				{5, 10, "10%", 651, 199, 0.30568356374807987, 0.2016210739614995, 2.018998127734278},
+				{5, 20, "20%", 1303, 351, 0.2693783576362241, 0.3556231003039514, 1.7792072071231457},
+				{5, 30, "30%", 1955, 469, 0.23989769820971868, 0.475177304964539, 1.5844914839201176},
+				{4, 5, "05%", 325, 102, 0.31384615384615383, 0.1033434650455927, 2.0729109188683656},
+				{4, 10, "10%", 651, 186, 0.2857142857142857, 0.1884498480243161, 1.8871037776812851},
+				{4, 20, "20%", 1303, 335, 0.25709900230237914, 0.3394123606889564, 1.6981037446901819},
+				{4, 30, "30%", 1955, 455, 0.23273657289002558, 0.46099290780141844, 1.5371932306687708},
+				{6, 5, "05%", 325, 128, 0.39384615384615385, 0.12968591691995948, 2.6012999766191256},
+				{6, 10, "10%", 651, 215, 0.3302611367127496, 0.21783181357649442, 2.181329635491808},
+				{6, 20, "20%", 1303, 368, 0.28242517267843437, 0.3728470111448835, 1.8653796359581698},
+				{6, 30, "30%", 1955, 484, 0.24757033248081842, 0.49037487335359675, 1.6351681838322747}
+				})
+			in
+				Cells

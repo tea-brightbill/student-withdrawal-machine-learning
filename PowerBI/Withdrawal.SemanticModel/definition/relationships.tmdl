@@ -1,0 +1,11 @@
+relationship 8ca08311-3beb-5f4c-8375-69e36a051bd4
+	fromColumn: Forecasts.ModelKey
+	toColumn: Estimators.ModelKey
+
+relationship d62430a5-4d08-58c7-bbd1-eadb358f7037
+	fromColumn: Transfer.ModelKey
+	toColumn: Estimators.ModelKey
+
+relationship 2aa57bb3-158b-59a5-b6cd-800f57ac22bf
+	fromColumn: Support.ModelKey
+	toColumn: Estimators.ModelKey

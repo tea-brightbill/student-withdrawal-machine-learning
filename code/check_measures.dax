@@ -1,0 +1,96 @@
+// Aggregate QA queries. Run in DAX query view on the refreshed local model.
+
+// Forecasts
+EVALUATE SUMMARIZECOLUMNS(
+    'Estimators'[ModelKey],
+    "M0", [Brier],
+    "M1", [Predicted],
+    "M2", [ROC area],
+    "M3", [Avg precision],
+    "M4", [Cal slope],
+    "M5", [Skill]
+)
+
+// All measures should be blank here.
+EVALUATE ROW(
+    "M0", [Brier],
+    "M1", [Predicted],
+    "M2", [ROC area],
+    "M3", [Avg precision],
+    "M4", [Cal slope],
+    "M5", [Skill]
+)
+
+// Transfer
+EVALUATE SUMMARIZECOLUMNS(
+    'Estimators'[ModelKey], 'Transfer'[SliceKey],
+    "M0", [Test n],
+    "M1", [Observed risk],
+    "M2", [Estimated risk],
+    "M3", [Test AUROC],
+    "M4", [Test Brier]
+)
+
+// All measures should be blank here.
+EVALUATE ROW(
+    "M0", [Test n],
+    "M1", [Observed risk],
+    "M2", [Estimated risk],
+    "M3", [Test AUROC],
+    "M4", [Test Brier]
+)
+
+// Support
+EVALUATE SUMMARIZECOLUMNS(
+    'Estimators'[ModelKey], 'Support'[RateKey],
+    "M0", [Reviewed],
+    "M1", [Withdrawals],
+    "M2", [Precision],
+    "M3", [Recall],
+    "M4", [Lift]
+)
+
+// All measures should be blank here.
+EVALUATE ROW(
+    "M0", [Reviewed],
+    "M1", [Withdrawals],
+    "M2", [Precision],
+    "M3", [Recall],
+    "M4", [Lift]
+)
+
+// Audit
+EVALUATE SUMMARIZECOLUMNS(
+    'Audit'[CellKey],
+    "M0", [Eligible],
+    "M1", [Later exits],
+    "M2", [Flag rate],
+    "M3", [Coverage],
+    "M4", [False positive],
+    "M5", [False negative]
+)
+
+// All measures should be blank here.
+EVALUATE ROW(
+    "M0", [Eligible],
+    "M1", [Later exits],
+    "M2", [Flag rate],
+    "M3", [Coverage],
+    "M4", [False positive],
+    "M5", [False negative]
+)
+
+// Patterns
+EVALUATE SUMMARIZECOLUMNS(
+    'Patterns'[BinKey],
+    "M0", [Enrollments],
+    "M1", [Events],
+    "M2", [Exit rate]
+)
+
+// All measures should be blank here.
+EVALUATE ROW(
+    "M0", [Enrollments],
+    "M1", [Events],
+    "M2", [Exit rate]
+)

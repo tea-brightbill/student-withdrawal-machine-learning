@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "810d7fb1ce5a5894",
+  "position": {
+    "x": 24,
+    "y": 710,
+    "width": 1294,
+    "height": 60,
+    "z": 600,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Record counts are not study time. Zero means no activity was recorded. Prediction does not establish whether adding clicks would change outcomes. Source  /  Kuzilek, Hlosta and Zdrahal, OULAD (UCI 349), CC BY 4.0.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "11pt",
+                      "color": "#4B6173",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

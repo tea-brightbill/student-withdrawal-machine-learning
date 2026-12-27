@@ -1,0 +1,9 @@
+"test","comparisons","values","max_error","tolerance"
+"Capacity",120,1080,0,1e-08
+"Fixed intervals",31,124,4.33680868994202e-19,1e-08
+"Paired gain",31,31,4.60379347491657e-17,1e-08
+"Primary performance",30,298,2.2622570483577e-10,1e-06
+"Refit draws",1,200,2.77555756156289e-17,1e-08
+"Refit interval",1,4,4.33680868994202e-19,1e-08
+"Subgroup flags",1800,14376,0,1e-08
+"Subgroup performance",450,4470,6.97152280348945e-09,1e-06
